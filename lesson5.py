@@ -1,3 +1,5 @@
+#!/usr/bin/env python3
+
 import os
 from dotenv import load_dotenv
 
@@ -33,9 +35,9 @@ if not os.path.exists(DOCUMENT_PATH) and os.path.exists("../company_policy.txt")
 CHROMA_DIR = "./chroma_policy_db"
 
 CHUNK_SIZE = 120 # Number of characters per chunk
-CHUNK_OVERLAP = 30 # Number of characters to overlap between chunks
+CHUNK_OVERLAP = 50 # Number of characters to overlap between chunks
 
-TOP_K = 3 # Number of chunks to return
+TOP_K = 1 # Number of chunks to return
 FETCH_K = 8 # Fetches 8 chunks from the vector store, but only returns the top 3
 
 # Refuse threshold:
